@@ -12,4 +12,4 @@ The designs are release under the [CERN Open Hardware License v2 Strong (CERN-OH
 
 ## Where to Buy
 
-Purchase information goes here for. [H.M.E.] the only authorized dealer.
+Purchase information goes here for [H.M.E.](https://   ) the only authorized dealer.
