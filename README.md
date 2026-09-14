@@ -5,6 +5,8 @@ WRAITH — Acts as the main CAN control center and computer logic board for two 
 
 Essentially WRAITH 3000 is a PAIC - Programmable Automotive Integration Controller or "Payk."
 
+A PAIC bridges the electrical, electronic, and communication systems of modern vehicles and custom powertrain applications.
+
 # WRAITH architecture is fundamentally consist of:
 
 3x CAN → network communication
