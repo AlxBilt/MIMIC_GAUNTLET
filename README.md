@@ -1,15 +1,26 @@
 # MIMIC_WRAITH-3000
-WRAITH — Acts as the main CAN control center and computer logic board for two opposing automotive system. A working foundation for creating custom automotive CAN interfaces, signal translators, and vehicle integration modules.Basically a gateway module.
+Programmable Automotive Integration Controller.
+
+WRAITH — Acts as the main CAN control center and computer logic board for two opposing automotive system. A working foundation for creating custom automotive CAN interfaces, signal translators, and vehicle integration modules.
+
+Essentially WRAITH 3000 is a PAIC - Programmable Automotive Integration Controller or "Payk."
 
 # WRAITH architecture is fundamentally consist of:
 
 3x CAN → network communication
+
 2x MCP4728 → programmable analog outputs
+
 BMP388 → pressure/barometric input
+
 ADG728 → 1 to 8 Analog switch
+
 MAX31856 → thermocouple/EGT
+
 CM728S → cruise-control hardware interface
+
 PCA9306 → I²C voltage-domain/interface capability
+
 FM3520B → additional vehicle interface capability
 
                  ┌── CAN 1
