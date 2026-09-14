@@ -40,7 +40,7 @@ FM3520B → additional vehicle interface capability
 
 ## Overview
 
-This repository contains the official MIMIC WRAITH-3000 hardware designs that can be used with OSCAR_Punot-de-Partida firmware or the ECHO firmware. All designs have been made in Kicad 10.
+This repository contains the official MIMIC WRAITH-3000 hardware designs that can be used with OSCAR_Punot-de-Partida (open source) firmware or the ECHO (a Fummins proprietary application) firmware. All designs have been made in Kicad 10.
 License
 
 ## License
