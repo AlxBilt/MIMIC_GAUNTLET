@@ -1,13 +1,13 @@
-# MIMIC_WRAITH-3000
+# MIMIC_GAUNTLET
 Programmable Automotive Integration Controller.
 
-WRAITH — Acts as the main CAN control center and computer logic board for two opposing automotive system. A working foundation for creating custom automotive CAN interfaces, signal translators, and vehicle integration modules.
+The Gauntlet — Acts as the main CAN control center and computer logic board for two opposing automotive system. A working foundation for creating custom automotive CAN interfaces, signal translators, and vehicle integration modules.
 
-Essentially WRAITH 3000 is a PAIC - Programmable Automotive Integration Controller or "Payk."
+Essentially the Gauntlet is a PAIC - Programmable Automotive Integration Controller or "Payk."
 
 A PAIC bridges the electrical, electronic, and communication systems of modern vehicles and custom powertrain applications.
 
-# WRAITH architecture is fundamentally consist of:
+# Architecture is fundamentally consist of:
 
 3x CAN → network communication
 
@@ -19,11 +19,11 @@ ADG728 → 1 to 8 Analog switch
 
 MAX31856 → thermocouple/EGT
 
-CM728S → cruise-control hardware interface
+CM728S → MIMIC custom cruise-control hardware interface
 
 PCA9306 → I²C voltage-domain/interface capability
 
-FM3520B → additional vehicle interface capability
+2x FM3520B → MIMIC custom breakout for additional vehicle interface capability
 
                  ┌── CAN 1
                  ├── CAN 2
