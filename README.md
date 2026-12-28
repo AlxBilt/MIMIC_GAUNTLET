@@ -5,25 +5,27 @@ The Gauntlet — Acts as the main CAN control center and computer logic board fo
 
 Essentially the Gauntlet is a PAIC - Programmable Automotive Integration Controller or "Payk."
 
-A PAIC bridges the electrical, electronic, and communication systems of modern vehicles and custom powertrain applications.
+A PAIC bridges the electrical, electronic, and communication systems of modern vehicles and custom powertrain applications. Designed to be modular, i.e, the ability to have the breakout boards easily removable. 
 
-# Architecture is fundamentally consist of:
+# Architecture fundamentally consist of:
 
-3x CAN → network communication
+Teensy 4.1, the "Mind Stone." 
 
-2x MCP4728 → programmable analog outputs
+3x CAN → network communication;
 
-BMP388 → pressure/barometric input
+2x MCP4728 → programmable analog outputs;
 
-ADG728 → 1 to 8 Analog switch
+BMP388 → pressure/barometric input;
 
-MAX31856 → thermocouple/EGT
+ADG728 → 1 to 7 Analog switch;
 
-CM728S → MIMIC custom cruise-control hardware interface
+MAX31856 → thermocouple/EGT;
 
-PCA9306 → I²C voltage-domain/interface capability
+CM728S → MIMIC custom cruise-control hardware interface;
 
-2x FM3520B → MIMIC custom breakout for additional vehicle interface capability
+PCA9306 → I²C voltage-domain/interface capability;
+
+2x FM3520B → MIMIC custom breakout for additional vehicle interface capability;
 
                  ┌── CAN 1
                  ├── CAN 2
@@ -40,8 +42,9 @@ PCA9306 → I²C voltage-domain/interface capability
 
 ## Overview
 
-This repository contains the official MIMIC WRAITH-3000 hardware designs that can be used with OSCAR_Punot-de-Partida (open source) firmware or the ECHO (a Fummins proprietary application) firmware. All designs have been made in Kicad 10.
-License
+This repository may contain the official MIMIC GAUNTLET hardware designs that can be used with OSCAR_Punot-de-Partida (open source) firmware or the ECHO (a Fummins proprietary application) firmware. All designs have been made in Kicad 10.
+
+*Additional Documentation such as 48 connector pin-out, how to-s- etc will be uploaded accordingly. 
 
 ## License
 
@@ -49,4 +52,4 @@ The designs are release under the [CERN Open Hardware License v2 Strong (CERN-OH
 
 ## Where to Buy
 
-Purchase information goes here for [H.M.E.](https://hmeenterprise.wixsite.com/mimic-sales) the only authorized dealer.
+Purchase at [H.M.E.](https://hmeenterprise.wixsite.com/mimic-sales) the only authorized dealer.
